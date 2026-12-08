@@ -43,6 +43,8 @@
 		<meta id="collection-1" property="belongs-to-collection">The Guardian’s 100 Best Novels of All Time (2026)</meta>
 		<meta property="collection-type" refines="#collection-1">set</meta>
 		<meta property="group-position" refines="#collection-1">83</meta>
+		<meta id="collection-2" property="belongs-to-collection">Bokklubben World Library</meta>
+		<meta property="collection-type" refines="#collection-2">set</meta>
 		<meta property="schema:abstract">A grand family tries to cling to wealth and power in nineteenth century northern Germany.</meta>
 		<dc:description>
 			&lt;p&gt;The Buddenbrooks have worked hard to make their name, and the eponymous firm of Johann Buddenbrook is widely known for its trading prowess. But despite trappings like an imposing town house on Meng Street, under the surface the cracks are showing: Johann’s first son isn’t living up to the status the family desires, and there are more problems to come.&lt;/p&gt;
